@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+reportlab>=4.0.0
+pyttsx3>=2.90
+# Optional — for voice recognition:
+# SpeechRecognition>=3.10.0
+# PyAudio>=0.2.13
